@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Origin — Review every pull request with AI</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="hero" id="top">
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="Origin home">origin.</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#how">HOW IT WORKS</a>
+        <a href="#benchmarks">BENCHMARKS</a>
+        <a href="#docs">DOCS</a>
+      </nav>
+
+      <button class="download-btn" id="downloadBtn">Download</button>
+    </header>
+
+    <div class="ghost-word" aria-hidden="true">origin</div>
+
+    <section
+      class="visual"
+      role="img"
+      aria-label="Moss-covered fallen tree trunk curling into a loop"
+      data-image="./assets/tree.png"
+      data-density="50"
+      data-dot="30"
+      data-reach="30"
+      data-lift="51"
+      data-damping="58"
+    >
+      <canvas></canvas>
+    </section>
+
+
+    <section class="bottom-layout">
+      <div class="headline-block">
+        <button class="dark-cta" id="howBtn">
+          <span>See how it works</span>
+          <span class="arrow">↗</span>
+        </button>
+
+        <h1>Ship code that<br />survives review</h1>
+      </div>
+
+      <p class="intro">
+        Origin reads every pull request the moment it opens — catching the
+        regression, naming the blast radius, and writing the patch in your
+        codebase’s own idiom.
+      </p>
+
+      <div class="stat-grid" id="benchmarks">
+        <article class="stat-card">
+          <strong>94%</strong>
+          <div class="stat-bottom">
+            <p>of flagged defects are confirmed by the author, not dismissed.</p>
+            <button aria-label="Read about review precision" class="round-link">↗</button>
+          </div>
+        </article>
+
+        <article class="stat-card">
+          <strong>40+</strong>
+          <div class="stat-bottom">
+            <p>languages and frameworks indexed across your repos.</p>
+            <button aria-label="Open supported languages" class="round-link">↗</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="demo-panel" id="how" hidden>
+      <button class="panel-close" id="closePanel" aria-label="Close">×</button>
+      <span class="eyebrow">HOW IT WORKS</span>
+      <h2>Diff → analysis → patch.</h2>
+      <p>Origin indexes the whole repository, not just the diff — so it traces a changed function to every caller, flags the tests that should have failed, and opens a suggested commit you can take or ignore.</p>
+    </div>
+
+    <div id="docs" class="sr-anchor" aria-hidden="true"></div>
+  </main>
+
+  <script src="./script.js"></script>
+  <script src="./particles.js"></script>
+</body>
+</html>
